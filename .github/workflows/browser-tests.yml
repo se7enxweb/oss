@@ -20,6 +20,7 @@ on:
 
 jobs:
     regression-oss-setup1:
+        if: github.repository_owner == 'ibexa'
         name: "PHP 7.3/Node 14/PostgreSQL/Varnish/Redis"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -35,6 +36,7 @@ jobs:
             timeout: 60
         secrets: inherit
     regression-oss-setup2:
+        if: github.repository_owner == 'ibexa'
         name: "PHP 7.4/Node 16/MySQL"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -50,6 +52,7 @@ jobs:
             timeout: 60
         secrets: inherit
     regression-oss-setup3:
+        if: github.repository_owner == 'ibexa'
         name: "PHP 8.3/Node 18/MySQL"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
