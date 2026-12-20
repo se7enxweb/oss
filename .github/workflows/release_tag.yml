@@ -7,6 +7,7 @@ on:
 
 jobs:
   create_release_for_tag:
+    if: github.repository_owner == 'ibexa'
     uses: ibexa/gh-workflows/.github/workflows/release.yml@main
     secrets:
       AUTOMATION_CLIENT_ID: ${{ secrets.AUTOMATION_CLIENT_ID }}
