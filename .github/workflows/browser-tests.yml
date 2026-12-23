@@ -36,6 +36,8 @@ jobs:
             skeleton-version: "^5.0"
             package-name: "ibexa/oss"
             database: "mysql"
+            # The admin's CKEditor 5 build tools need Node.js 24.11 or later
+            node-version: "24"
             admin-paths: "/admin/login,/adminui/login"
             send-success-notification: ${{ inputs.send-success-notification == true }}
         secrets: inherit
