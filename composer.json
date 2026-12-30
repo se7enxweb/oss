@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/oss",
     "type": "metapackage",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "description": "se7enxweb meta package for eZ Platform Open Source 3.3 (PHP 8.x compatible)",
     "replace": {
         "ibexa/oss": "self.version"
